@@ -15,7 +15,6 @@ val kotlinDefaults = gradleConventionsDefaultsService.kotlin
 ext.detekt.autoCorrect = detektDefaults.autoCorrect
 ext.detekt.parallel = detektDefaults.parallel
 ext.detekt.debug = detektDefaults.debug
-ext.detekt.enableCompilerPlugin = detektDefaults.enableCompilerPlugin
 ext.detekt.buildUponDefaultConfig = detektDefaults.buildUponDefaultConfig
 
 ext.detekt.ignoredAndroidFlavors = detektDefaults.ignoredAndroidFlavors
@@ -33,7 +32,6 @@ ext.awaitKotlinConfigured { isKotlinUserConfigured ->
       autoCorrect = autoCorrect,
       parallel = parallel,
       debug = debug,
-      enableCompilerPlugin = enableCompilerPlugin,
       buildUponDefaultConfig = buildUponDefaultConfig,
     )
 
