@@ -6,7 +6,8 @@ android-plugin = "9.5.3"
 compose-jetbrains = "1.12.2"
 
 detekt = "1.23.8"
-detekt2 = "2.0.0-alpha.6"
+detekt2 = "2.0.0-alpha.7"
+detekt2Bootstrap = "2.0.0-alpha.6"
 
 dokka = "2.3.0"
 
@@ -36,6 +37,7 @@ buildscript-compose-compiler = { module = "org.jetbrains.kotlin:compose-compiler
 buildscript-compose-jetbrains = { module = "org.jetbrains.compose:compose-gradle-plugin", version.ref = "compose-jetbrains" }
 buildscript-detekt = { module = "io.gitlab.arturbosch.detekt:detekt-gradle-plugin", version.ref = "detekt" }
 buildscript-detekt2 = { module = "dev.detekt:detekt-gradle-plugin", version.ref = "detekt2" }
+buildscript-detekt2Bootstrap = { module = "dev.detekt:detekt-gradle-plugin", version.ref = "detekt2Bootstrap" }
 buildscript-dokka = { module = "org.jetbrains.dokka:dokka-gradle-plugin", version.ref = "dokka" }
 buildscript-ejson = { module = "com.eygraber:ejson-gradle", version.ref = "ejson" }
 buildscript-kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }

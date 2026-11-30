@@ -12,7 +12,6 @@ class GradleConventionsDetekt {
   var autoCorrect: Boolean = true
   var parallel: Boolean = true
   var debug: Boolean = false
-  var enableCompilerPlugin: Boolean = true
   var buildUponDefaultConfig: Boolean = true
 
   fun ignoreAndroidFlavors(vararg flavors: String) {

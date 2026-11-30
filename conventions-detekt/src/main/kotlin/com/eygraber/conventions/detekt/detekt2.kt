@@ -17,7 +17,6 @@ public fun Project.configureDetekt2(
   autoCorrect: Boolean = true,
   parallel: Boolean = true,
   debug: Boolean = false,
-  enableCompilerPlugin: Boolean = true,
   buildUponDefaultConfig: Boolean = true,
   useRootConfigFile: Boolean = true,
   useProjectConfigFile: Boolean = true,
@@ -31,7 +30,6 @@ public fun Project.configureDetekt2(
     autoCorrect = autoCorrect,
     parallel = parallel,
     debug = debug,
-    enableCompilerPlugin = enableCompilerPlugin,
     buildUponDefaultConfig = buildUponDefaultConfig,
     useRootConfigFile = useRootConfigFile,
     useProjectConfigFile = useProjectConfigFile,
@@ -47,7 +45,6 @@ public fun Project.configureDetekt2(
   autoCorrect: Boolean = true,
   parallel: Boolean = true,
   debug: Boolean = false,
-  enableCompilerPlugin: Boolean = true,
   buildUponDefaultConfig: Boolean = true,
   useRootConfigFile: Boolean = true,
   useProjectConfigFile: Boolean = true,
@@ -62,7 +59,6 @@ public fun Project.configureDetekt2(
     this.autoCorrect.set(autoCorrect)
     this.parallel.set(parallel)
     this.debug.set(debug)
-    this.enableCompilerPlugin.set(enableCompilerPlugin)
     this.buildUponDefaultConfig.set(buildUponDefaultConfig)
 
     val rootConfig = isolated.rootProject.projectDirectory.file("detekt.yml").asFile
