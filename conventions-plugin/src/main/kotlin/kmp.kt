@@ -233,24 +233,28 @@ fun KotlinMultiplatformExtension.configureKmpTargets(
   }
 
   if(androidNative) {
+    @Suppress("DEPRECATION")
     androidNativeArm32 {
       if(binaryType == BinaryType.Executable) {
         binaries.executable()
       }
     }
 
+    @Suppress("DEPRECATION")
     androidNativeArm64 {
       if(binaryType == BinaryType.Executable) {
         binaries.executable()
       }
     }
 
+    @Suppress("DEPRECATION")
     androidNativeX86 {
       if(binaryType == BinaryType.Executable) {
         binaries.executable()
       }
     }
 
+    @Suppress("DEPRECATION")
     androidNativeX64 {
       if(binaryType == BinaryType.Executable) {
         binaries.executable()
@@ -296,12 +300,6 @@ fun KotlinMultiplatformExtension.configureKmpTargets(
     }
 
     if(watchos) {
-      watchosArm32 {
-        if(binaryType == BinaryType.Executable) {
-          binaries.executable()
-        }
-      }
-
       watchosArm64 {
         if(binaryType == BinaryType.Executable) {
           binaries.executable()
@@ -373,6 +371,7 @@ fun KotlinMultiplatformExtension.configureKmpTargets(
     if(wasmWasi) {
       @OptIn(ExperimentalWasmDsl::class)
       wasmWasi {
+        @Suppress("DEPRECATION")
         nodejs {
           if(binaryType == BinaryType.Executable) {
             binaries.executable()
