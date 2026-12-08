@@ -32,7 +32,7 @@ dependencyResolutionManagement {
 rootProject.name = "gradle-conventions"
 
 plugins {
-  id("com.gradle.develocity") version "4.6.1"
+  id("com.gradle.develocity") version "4.6.2"
 }
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
