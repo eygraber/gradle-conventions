@@ -8,7 +8,7 @@ compose-jetbrains = "1.13.0"
 detekt = "1.23.8"
 detekt2 = "2.0.0-alpha.7"
 
-dokka = "2.3.0"
+dokka = "2.3.1"
 
 ejson = "1.0.9"
 
