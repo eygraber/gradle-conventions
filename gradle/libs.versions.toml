@@ -6,7 +6,7 @@ android-plugin = "9.5.3"
 compose-jetbrains = "1.13.0"
 
 detekt = "1.23.8"
-detekt2 = "2.0.0-alpha.7"
+detekt2 = "2.0.0-alpha.8"
 
 dokka = "2.3.1"
 
